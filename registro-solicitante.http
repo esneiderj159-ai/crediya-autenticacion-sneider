@@ -1,0 +1,13 @@
+### Registrar solicitante - Prueba salario cero
+POST http://localhost:8081/api/v1/usuarios
+Content-Type: application/json
+
+{
+  "nombres": "Maria Fernanda",
+  "apellidos": "Lopez Garcia",
+  "fechaNacimiento": "1998-05-15",
+  "direccion": "Calle 10 # 20-30",
+  "telefono": "3001234567",
+  "correoElectronico": "maria.fernanda.prueba2026@gmail.com",
+  "salarioBase": 0
+}
